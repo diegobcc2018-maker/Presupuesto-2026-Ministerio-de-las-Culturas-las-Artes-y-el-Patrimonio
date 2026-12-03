@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presupuesto 2026 · Ministerio de las Culturas, las Artes y el Patrimonio (Partida 29)</title>
+<style>
+:root{--bg:#e3f0fc;--shell:#f9fcff;--fg:#10233a;--mut:#4f6680;--card:#ffffff;--bd:#d3e5f7;--ac:#2b78cc;--ac2:#1a5a9e;--onac:#ffffff;--ok:#2b7f47;--g1:#eaf4fe;--g2:#d6e9fb;--g3:#f5faff;--hero1:#e6f2fd;--hero2:#a9d1f7;--sh:0 10px 30px rgba(43,120,204,.10)}
+@media(prefers-color-scheme:dark){:root:not([data-t=l]){--bg:#0b1522;--shell:#101d2e;--fg:#e6f1fc;--mut:#9fbad6;--card:#172a40;--bd:#2a4565;--ac:#6db3f5;--ac2:#9cccfa;--onac:#0b1522;--ok:#7fd69a;--g1:#1c3250;--g2:#25436a;--g3:#132438;--hero1:#1f3f66;--hero2:#14283f;--sh:0 10px 30px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--ac2)}:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+html{scroll-behavior:smooth}
+
+/* ===== Estructura: barra lateral + contenido ===== */
+.app{display:flex;gap:18px;max-width:1480px;margin:0 auto;padding:16px;align-items:flex-start}
+.content{flex:1;min-width:0;background:var(--shell);border-radius:30px;padding:22px;box-shadow:var(--sh)}
+nav{position:sticky;top:16px;width:90px;flex:0 0 90px;height:calc(100vh - 32px);display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 8px;border-radius:30px;background:linear-gradient(180deg,#6bb4f2 0%,#2b78cc 100%);box-shadow:0 12px 28px rgba(43,120,204,.35);overflow-y:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+.brand{width:46px;height:46px;border-radius:16px;background:#fff;color:#1f68b8;font-weight:800;font-size:1.05rem;display:grid;place-items:center;margin-bottom:12px;flex:0 0 auto;letter-spacing:-.02em}
+nav a{display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;padding:.7rem .2rem;border-radius:20px;color:#fff;text-decoration:none;font-size:.68rem;font-weight:600;text-align:center;line-height:1.15;transition:background .2s,color .2s}
+nav a svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav a:hover{background:rgba(255,255,255,.2)}
+nav a.active{background:#fff;color:#1a5a9e;box-shadow:0 6px 14px rgba(10,40,90,.18)}
+nav a:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+
+/* ===== Banner de bienvenida ===== */
+header{position:relative;overflow:hidden;border-radius:26px;padding:1.6rem 1.8rem 1.4rem;background:linear-gradient(110deg,var(--hero1),var(--hero2));color:var(--fg);border:0}
+header::before{content:"";position:absolute;right:-50px;top:-70px;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.42)}
+header::after{content:"";position:absolute;right:150px;bottom:-90px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.28)}
+header>*{position:relative;z-index:1}
+header h1{font-family:Georgia,"Times New Roman",serif;font-size:1.65rem;line-height:1.25;margin:0 0 .4rem;color:var(--ac2);max-width:44ch}
+header p{margin:.2rem 0 .9rem;max-width:68ch;font-size:.95rem}
+header .ctl{margin:.4rem 0 0}
+
+/* ===== Secciones como tarjetas ===== */
+main{max-width:none;margin:0;padding:0 0 1rem}
+section{margin:1.3rem 0;padding:1.3rem 1.4rem;background:var(--card);border:1px solid var(--bd);border-radius:26px;box-shadow:var(--sh);scroll-margin-top:16px}
+h1,h2,h3{margin:0}
+h2{display:flex;align-items:center;gap:.65rem;font-size:1.25rem;color:var(--fg);border:0;padding:0;margin-bottom:.9rem}
+h2::before{content:"";flex:0 0 auto;width:10px;height:26px;border-radius:6px;background:linear-gradient(180deg,#7dbbf6,var(--ac))}
+h3{font-size:1.05rem;color:var(--ac2);margin:.2rem 0 .5rem}
+.card{background:var(--g3);border:1px solid var(--bd);border-radius:20px;padding:1.1rem 1.2rem;margin:.9rem 0}
+.card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}
+
+/* ===== KPIs tipo tarjetas de dispositivo ===== */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.8rem}
+.kpi{border:1px solid var(--bd);border-radius:20px;padding:.9rem 1rem;background:var(--g3);transition:transform .15s}
+.kpi:hover{transform:translateY(-2px)}
+.kpi b{display:block;font-size:1.4rem;line-height:1.2;overflow-wrap:anywhere}
+.kpi span{font-size:.82rem;color:var(--mut)}
+.kpi:nth-child(1){background:var(--ac);border-color:var(--ac);color:var(--onac)}
+.kpi:nth-child(1) span{color:inherit;opacity:.92}
+.kpi:nth-child(3){background:var(--g2)}
+.kpi:nth-child(5){background:linear-gradient(135deg,#9bcbf8,#5aa9ee);border-color:transparent;color:#10233a}
+.kpi:nth-child(5) span{color:#17375c}
+
+/* ===== Tablas ===== */
+.tw{overflow-x:auto;border:1px solid var(--bd);border-radius:18px;background:var(--card)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:.9rem}
+th,td{padding:.55rem .75rem;text-align:left;border:0;border-bottom:1px solid var(--bd)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+th{background:var(--g2);color:var(--ac2);font-size:.82rem;text-transform:none;position:sticky;top:0}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even) td{background:var(--g3)}
+tbody tr:hover td{background:var(--g1)}
+tbody tr.sel td{background:color-mix(in srgb,var(--ac) 20%,var(--card));font-weight:600}
+th button{all:unset;cursor:pointer;font-weight:700;display:block;width:100%}
+th button:focus-visible{outline:3px solid var(--ac)}
+section>table,.card>table{border:1px solid var(--bd);border-radius:18px;overflow:hidden}
+
+/* ===== Controles ===== */
+button,select,input{font:inherit;color:var(--fg);background:var(--g3);border:1px solid var(--bd);border-radius:14px;padding:.45rem .8rem}
+input:focus,select:focus{border-color:var(--ac);outline:3px solid color-mix(in srgb,var(--ac) 30%,transparent);outline-offset:0}
+button{cursor:pointer;border-radius:999px;padding:.5rem 1.1rem;font-weight:600;background:var(--card);transition:background .15s,transform .1s}
+button:hover{background:var(--g2)}button:active{transform:scale(.97)}
+button.p{background:var(--ac);color:var(--onac);border-color:var(--ac);box-shadow:0 6px 14px rgba(43,120,204,.3)}
+button.p:hover{background:color-mix(in srgb,var(--ac) 88%,#000)}
+td button{border:0;background:var(--g2);color:var(--ac2);padding:.15rem .7rem;font-weight:700;font-size:.88rem;text-align:left}
+td button[aria-pressed="true"]{background:var(--ac);color:var(--onac)}
+.ctl{display:flex;flex-wrap:wrap;gap:.8rem;align-items:end;margin:.6rem 0}
+.ctl label{display:flex;flex-direction:column;font-size:.82rem;gap:.25rem;color:var(--mut);font-weight:600}
+input[type=range]{accent-color:var(--ac);padding:0;background:none;border:0;min-width:180px}
+input[type=search]{min-width:260px}
+
+/* ===== Varios ===== */
+.warn{border:0;border-left:6px solid var(--ac);padding:.8rem 1rem;background:var(--g2);border-radius:16px;margin:1rem 0 0}
+.ok{color:var(--ok);font-weight:700}
+svg{max-width:100%;height:auto}svg text{fill:var(--fg);font-size:12px}
+.bar{cursor:pointer}.bar rect{rx:6px;transition:opacity .15s}.bar:hover rect{opacity:.85}
+.bar:focus-visible rect{stroke:var(--ac2);stroke-width:3}
+details{border:1px solid var(--bd);border-radius:18px;padding:.6rem 1rem;margin:.6rem 0;background:var(--g3)}
+summary{cursor:pointer;font-weight:700;color:var(--ac2)}
+pre{white-space:pre-wrap;word-break:break-word;font-size:.78rem;max-height:260px;overflow:auto;background:var(--card);padding:.7rem;border:1px solid var(--bd);border-radius:14px}
+.sr{position:absolute;left:-9999px}.src{font-size:.82rem;color:var(--mut)}
+.vs td:first-child{white-space:nowrap}
+ul{padding-left:1.2rem}
+
+@media(prefers-color-scheme:dark){:root:not([data-t=l]) header::before{background:rgba(109,179,245,.14)}:root:not([data-t=l]) header::after{background:rgba(109,179,245,.09)}}
+/* ===== Móvil ===== */
+@media(max-width:860px){
+ .app{flex-direction:column;align-items:stretch;padding:10px;gap:10px}
+ nav{position:sticky;top:8px;z-index:20;width:100%;flex:none;height:auto;flex-direction:row;justify-content:flex-start;overflow-x:auto;padding:8px;border-radius:22px;gap:4px}
+ nav a{width:auto;min-width:68px;flex:0 0 auto;padding:.5rem .55rem}
+ .brand{display:none}
+ .content{padding:12px;border-radius:24px;width:100%;max-width:100%}
+ header{padding:1.2rem}header h1{font-size:1.3rem}
+ section{padding:1rem;border-radius:22px}
+ body{font-size:15px}th,td{padding:.4rem .5rem}
+ input[type=search]{min-width:0;width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="sr" href="#main" style="position:absolute">Saltar al contenido</a>
+<div class="app">
+<nav aria-label="Secciones"><div class="brand" aria-hidden="true">29</div><a href="#inicio" aria-label="Inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><span>Inicio</span></a><a href="#min" aria-label="Ministerio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10M10 21V10M14 21V10M19 21V10"/><path d="M2 10l10-6 10 6z"/></svg><span>Ministerio</span></a><a href="#ia" aria-label="Institución A"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>Inst. A</span></a><a href="#ley" aria-label="Pagos y ley"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg><span>Pagos y ley</span></a><a href="#macro" aria-label="Escenario y macro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg><span>Escenario</span></a><a href="#hall" aria-label="Hallazgos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0012 3z"/></svg><span>Hallazgos</span></a><a href="#datos" aria-label="Datos y método"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span>Datos</span></a></nav>
+<div class="content">
+<header>
+<h1>Presupuesto 2026 · Ministerio de las Culturas, las Artes y el Patrimonio (Partida 29)</h1>
+<p>Desafío de Macroeconomía I · UCN Ciencias Empresariales · Prof. Alberto Rojas Castro · Integrantes: <strong id="integ"></strong></p>
+<div class="ctl"><button id="reset" class="p" type="button">Restablecer vistas y valores iniciales</button><button id="dl" type="button">Descargar CSV final (pagos_final.csv)</button><button id="dlo" type="button">Descargar CSV original</button></div>
+</header>
+<main id="main">
+
+<section id="inicio"><h2>Inicio y síntesis</h2>
+<div class="kpis" id="kpis" role="list"></div>
+<div class="card" id="sint"></div>
+<p class="warn"><strong>Alcance:</strong> los pagos del CSV no son gasto devengado y la ley corresponde al presupuesto inicial. Una tasa de pagos no demuestra por sí sola eficiencia, atraso ni orientación cíclica. Un capítulo ausente de la descarga no equivale a cero pagos. El 75,00% equivale a 9 de 12 meses transcurridos al corte del 30/09/2026 (avance lineal del año); es un referente del trabajo, no una meta de la ley.</p></section>
+
+<section id="min"><h2>Explorador del ministerio (Nivel 1: capítulos)</h2>
+<p id="u1" class="src"></p>
+<div class="ctl"><label>Buscar capítulo (código o nombre)<input id="q1" type="search"></label></div>
+<div class="tw"><table id="t1"></table></div><p id="e1" role="status"></p>
+<div id="c1"></div>
+<div class="card" id="k1"></div></section>
+
+<section id="ia"><h2>Explorador de la Institución A (Nivel 2: áreas)</h2>
+<p id="u2" class="src"></p>
+<div class="ctl"><label>Buscar área (código o nombre)<input id="q2" type="search"></label></div>
+<div class="tw"><table id="t2"></table></div><p id="e2" role="status"></p>
+<div id="c2"></div>
+<div class="card" id="k2"></div></section>
+
+<section id="ley"><h2>Pagos y ley (Ley 21.796, total de GASTOS de cada capítulo)</h2>
+<p class="src">Tasa de pagos = pagos en pesos ÷ (ley en miles de pesos × 1.000). Diferencia frente a 75,00% en puntos porcentuales y en pesos. Páginas: se indica la del PDF (archivo de 1.302 páginas) y entre paréntesis la numeración impresa.</p>
+<div class="tw"><table id="t3"></table></div><div id="c3"></div><div class="card" id="k3"></div></section>
+
+<section id="macro"><h2>Escenario y análisis macroeconómico</h2>
+<div class="card"><h3>Escenario interactivo de pagos</h3>
+<div class="ctl"><label>Capítulo<select id="sc"></select></label>
+<label>Meta de pagos (% de la ley)<input id="sm" type="number" min="0" max="200" step="0.01" value="75.00"></label>
+<label>Ajuste fino<input id="sr" type="range" min="0" max="150" step="0.01" value="75"></label></div>
+<div id="so" role="status" aria-live="polite"></div></div>
+<div class="card"><h3>Multiplicador (valores de referencia precargados; puede editarlos o vaciarlos para ver el resultado simbólico)</h3>
+<div class="ctl"><label>Parte de la diferencia que es compra pública, % (α)<input id="ma" type="number" step="0.01" min="0" max="100"></label>
+<label>Propensión a consumir (c)<input id="mc" type="number" step="0.0001" min="0" max="1"></label>
+<label>Tasa impositiva (t)<input id="mt" type="number" step="0.001" min="0" max="1"></label>
+<label>Propensión a importar (m)<input id="mm" type="number" step="0.0001" min="0" max="1"></label></div>
+<div id="mo" role="status" aria-live="polite"></div></div>
+<div class="card" id="vsrc"></div>
+<div class="card" id="mtxt"></div></section>
+
+<section id="hall"><h2>Hallazgos y conclusiones</h2><div id="h"></div></section>
+
+<section id="datos"><h2>Datos y método</h2>
+<details open><summary>Fuentes, período y unidades</summary><div id="fuentes"></div></details>
+<details open><summary>Validaciones V1–V5</summary><div id="val"></div></details>
+<details><summary>Registro de uso de IA y tres comprobaciones</summary><div id="ialog"></div></details>
+<details><summary>Código de cálculo</summary><pre id="code"></pre></details>
+<details><summary>CSV original (sin modificar salvo fin de línea)</summary><pre id="po"></pre></details>
+<details><summary>CSV final depurado</summary><pre id="pc"></pre></details></section>
+</main>
+</div></div>
+
+<script id="orig" type="text/plain">partida,capitulo,area,nombre_partida,nombre_capitulo,nombre_area,count,sum
+29,01,003,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI ATACAMA,427,1601179955
+29,01,004,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI COQUIMBO,550,2536256712
+29,01,007,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI MAULE,600,2395717733
+29,01,011,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI AYSÉN,439,1942613428
+29,01,012,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI MAGALLANES,442,1369088703
+29,01,013,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI METROPOLITANA,1654,24478796297
+29,01,014,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SUBSECRETARIA,6617,102726644858
+29,01,015,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI LOS RÍOS,504,2887301395
+29,01,016,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI ARICA Y PARINACOTA,484,1728444978
+29,01,017,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI ÑUBLE,326,1804340134
+29,01,008,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI BIOBÍO,734,4026721597
+29,01,002,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI ANTOFAGASTA,303,1627138503
+29,01,006,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI OHIGGINS,556,1743786255
+29,01,001,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI TARAPACÁ,470,2026605159
+29,01,009,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI ARAUCANÍA,560,3211698139
+29,01,010,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI LOS LAGOS,486,3621444389
+29,01,005,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI VALPARAÍSO,1088,9551786214
+29,02,001,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DEL PATRIMONIO CULTURAL,DIRECCIÓN DEL SERVICIO,591,2216389855
+29,03,018,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE AYSÉN,412,334796245
+29,03,001,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,3803,42621208091
+29,03,007,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,CENTRO NACIONAL CONSERVACIÓN Y RESTAURACIÓN,165,123017005
+29,03,009,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE ANTOFAGASTA,445,526132039
+29,03,016,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE LA ARAUCANÍA,333,288609293
+29,03,024,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,BIBLIOREDES,1264,16882905876
+29,03,004,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,MUSEO NACIONAL DE HISTORIA NATURAL,264,621715097
+29,03,006,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,BIBLIOTECA NACIONAL,416,691230451
+29,03,011,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE COQUIMBO,928,776726257
+29,03,012,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE VALPARAÍSO,578,773833761
+29,03,015,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DEL BÍO - BÍO,654,861531933
+29,03,017,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE LOS LAGOS,666,361611547
+29,03,019,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE MAGALLANES,434,448835605
+29,03,022,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,ARCHIVO NACIONAL,363,1144878356
+29,03,023,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,CONSEJO MONUMENTOS NACIONALES,1847,7654126715
+29,03,032,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DEL ÑUBLE,255,148135029
+29,03,005,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,MUSEO HISTÓRICO NACIONAL,326,561896707
+29,03,010,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE ATACAMA,370,354978555
+29,03,003,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,MUSEO NACIONAL DE BELLAS ARTES,206,559106453
+29,03,033,"MINISTERIO DE LAS CULTURAS, LAS ARTES Y EL PATRIMO",SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,MUSEOS NACIONALES,969,11517866374
+29,03,029,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE LOS RÍOS,380,316211811
+29,03,034,"MINISTERIO DE LAS CULTURAS, LAS ARTES Y EL PATRIMO",SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,FOMENTO DEL ACCESO AL PATRIMONIO Y APOYO A ORGANIZ,265,12734306376
+29,03,020,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,MUSEO ISLA DE PASCUA,12,17478664
+</script>
+<script id="clean" type="text/plain">partida,capitulo,area,nombre_partida,nombre_capitulo,nombre_area,count,sum
+29,01,001,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI TARAPACÁ,470,2026605159
+29,01,002,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI ANTOFAGASTA,303,1627138503
+29,01,003,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI ATACAMA,427,1601179955
+29,01,004,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI COQUIMBO,550,2536256712
+29,01,005,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI VALPARAÍSO,1088,9551786214
+29,01,006,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI OHIGGINS,556,1743786255
+29,01,007,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI MAULE,600,2395717733
+29,01,008,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI BIOBÍO,734,4026721597
+29,01,009,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI ARAUCANÍA,560,3211698139
+29,01,010,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI LOS LAGOS,486,3621444389
+29,01,011,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI AYSÉN,439,1942613428
+29,01,012,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI MAGALLANES,442,1369088703
+29,01,013,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI METROPOLITANA,1654,24478796297
+29,01,014,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SUBSECRETARIA,6617,102726644858
+29,01,015,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI LOS RÍOS,504,2887301395
+29,01,016,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI ARICA Y PARINACOTA,484,1728444978
+29,01,017,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES,SEREMI ÑUBLE,326,1804340134
+29,02,001,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SUBSECRETARIA DEL PATRIMONIO CULTURAL,DIRECCIÓN DEL SERVICIO,591,2216389855
+29,03,001,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,3803,42621208091
+29,03,003,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,MUSEO NACIONAL DE BELLAS ARTES,206,559106453
+29,03,004,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,MUSEO NACIONAL DE HISTORIA NATURAL,264,621715097
+29,03,005,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,MUSEO HISTÓRICO NACIONAL,326,561896707
+29,03,006,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,BIBLIOTECA NACIONAL,416,691230451
+29,03,007,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,CENTRO NACIONAL CONSERVACIÓN Y RESTAURACIÓN,165,123017005
+29,03,009,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE ANTOFAGASTA,445,526132039
+29,03,010,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE ATACAMA,370,354978555
+29,03,011,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE COQUIMBO,928,776726257
+29,03,012,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE VALPARAÍSO,578,773833761
+29,03,015,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DEL BÍO - BÍO,654,861531933
+29,03,016,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE LA ARAUCANÍA,333,288609293
+29,03,017,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE LOS LAGOS,666,361611547
+29,03,018,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE AYSÉN,412,334796245
+29,03,019,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE MAGALLANES,434,448835605
+29,03,020,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,MUSEO ISLA DE PASCUA,12,17478664
+29,03,022,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,ARCHIVO NACIONAL,363,1144878356
+29,03,023,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,CONSEJO MONUMENTOS NACIONALES,1847,7654126715
+29,03,024,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,BIBLIOREDES,1264,16882905876
+29,03,029,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DE LOS RÍOS,380,316211811
+29,03,032,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,SNPC REGIÓN DEL ÑUBLE,255,148135029
+29,03,033,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,MUSEOS NACIONALES,969,11517866374
+29,03,034,MINISTERIO DE LAS CULTURAS LAS ARTES Y EL PATRIMONIO,SERVICIO NACIONAL DEL PATRIMONIO CULTURAL,FOMENTO DEL ACCESO AL PATRIMONIO Y APOYO A ORGANIZ,265,12734306376
+</script>
+<script id="app">
+"use strict";
+/* ===== Metadatos editables por el grupo ===== */
+const META={integrantes:"Diego Cortés, Carlos Álvarez, Fabián Rojas, Marcelo Álvarez",fechaDescarga:"28 de noviembre de 2026",corte:"Corte de pagos: 30/09/2026 (9 de 12 meses del año)."};
+/* ===== Ley 21.796 (miles de $). pdf = página del PDF; imp = numeración impresa ===== */
+const LEY={"01":{n:"Subsecretaría de las Culturas y las Artes",g:311731164,pdf:1172,imp:1160},"02":{n:"Subsecretaría del Patrimonio Cultural",g:3335930,pdf:1172,imp:1160},"03":{n:"Servicio Nacional del Patrimonio Cultural",g:212259106,pdf:1172,imp:1160}};
+const LEY_TOT={g:527326200,pdf:1170,imp:1158};
+const ING_TOT=[["05 Transferencias Corrientes",2382191],["06 Rentas de la Propiedad",10],["07 Ingresos de Operación",458920],["08 Otros Ingresos Corrientes",480848],["09 Aporte Fiscal",523395798],["12 Recuperación de Préstamos",102897],["13 Transferencias para Gastos de Capital",505426],["15 Saldo Inicial de Caja",110]];
+const GASTO_SUB={"01":{21:44610898,22:10456892,24:226427836,29:1557607,31:2395291,33:26282500},"02":{21:1724634,22:1489561,24:11819,29:109886},"03":{21:62412323,22:26346252,24:30345363,29:3074302,31:51767213,33:38310577}};
+const SUBN={21:"Personal",22:"Bienes y servicios",24:"Transferencias corrientes",29:"Activos no financieros",31:"Iniciativas de inversión",33:"Transferencias de capital"};
+const REF=0.75;
+/* Valores simbólicos del multiplicador y sus fuentes (aproximaciones: promedios nacionales, no valores marginales) */
+const VALS={c:{v:0.6206,lab:"c · consumo de los hogares, % del PIB (62,06%)",fuente:"Banco Mundial, Indicadores del Desarrollo Mundial: Gasto de consumo final de los hogares (% del PIB), Chile, 2018 = 62,06%. Código NE.CON.PRVT.ZS; consultado vía theglobaleconomy.com/Chile/household_consumption/",url:"https://www.theglobaleconomy.com/Chile/household_consumption/"},
+t:{v:0.206,lab:"t · ingresos tributarios, % del PIB (20,6%)",fuente:"OCDE (2024), Revenue Statistics 2024 – Chile: razón impuestos/PIB de Chile en 2023 = 20,6% (OCDE 2023: 33,9%).",url:"https://www.oecd.org/chile/revenue-statistics-chile.pdf"},
+m:{v:0.2965,lab:"m · importaciones de bienes y servicios, % del PIB (29,65%)",fuente:"Banco Mundial, WDI vía WITS: Importaciones de bienes y servicios (% del PIB), Chile, 2018 = 29,65%.",url:"https://wits.worldbank.org/CountryProfile/es/Country/CHL/Year/2018"}};
+const alphaOf=k=>{const s=GASTO_SUB[k];return((s[22]||0)+(s[29]||0)+(s[31]||0))/LEY[k].g};
+const $=n=>new Intl.NumberFormat("es-CL",{maximumFractionDigits:0}).format(Math.round(n));
+const P=x=>(x*100).toFixed(2).replace(".",",")+"%";
+const PP=x=>(x>=0?"+":"")+(x*100).toFixed(2).replace(".",",")+" pp";
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function parseCSV(t){const r=[];let row=[],f="",q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==","){row.push(f);f=""}else if(c=="\n"||c=="\r"){if(c=="\r"&&t[i+1]=="\n")i++;row.push(f);f="";if(row.length>1||row[0]!=="")r.push(row);row=[]}else f+=c}if(f!==""||row.length){row.push(f);r.push(row)}return r}
+function toObjs(t){const r=parseCSV(t),h=r[0];return r.slice(1).map(a=>{const o={};h.forEach((k,i)=>o[k]=a[i]);o.count=+o.count;o.sum=+o.sum;return o})}
+const ORIG=document.getElementById("orig").textContent,CLEAN=document.getElementById("clean").textContent;
+const rawRows=toObjs(ORIG),D=toObjs(CLEAN);
+/* ===== Agrupación por códigos (suma de sum y de count) ===== */
+const sumBy=(rows,k)=>{const m={};rows.forEach(r=>{const a=m[r[k]]||(m[r[k]]={cod:r[k],nombre:"",pagos:0,tx:0,n:0});a.pagos+=r.sum;a.tx+=r.count;a.n++;a.nombre=r["nombre_"+(k=="capitulo"?"capitulo":"area")]});return Object.values(m)};
+const TOT={pagos:D.reduce((s,r)=>s+r.sum,0),tx:D.reduce((s,r)=>s+r.count,0)};
+const CAPS=sumBy(D,"capitulo").map(c=>({...c,part:c.pagos/TOT.pagos})).sort((a,b)=>b.pagos-a.pagos);
+const elegibles=CAPS.filter(c=>c.n>=5).sort((a,b)=>b.pagos-a.pagos);
+const A=elegibles[0],tieA=elegibles.length>1&&elegibles[0].pagos===elegibles[1].pagos;
+const AR_ROWS=D.filter(r=>r.capitulo==A.cod);
+const AREAS=sumBy(AR_ROWS,"area").map(a=>({...a,part:a.pagos/A.pagos})).sort((a,b)=>b.pagos-a.pagos);
+let cum=0,n80=0;CAPS.forEach((c,i)=>{cum+=c.part;c.acum=cum;if(!n80&&cum>=0.8-1e-12)n80=i+1});
+const rate=c=>CAPS.find(x=>x.cod==c).pagos/(LEY[c].g*1000);
+/* ===== Estado ===== */
+const S0=()=>({q1:"",q2:"",sel1:null,sel2:null,s1:["pagos",-1],s2:["pagos",-1],s3:["pagos",-1]});let S=S0();
+/* ===== Utilidades de tabla y gráfico ===== */
+function table(id,cols,rows,sk,onsel,selKey){const [k,d]=S[sk];const srt=[...rows].sort((a,b)=>{const x=a[k],y=b[k];return(typeof x=="number"?x-y:String(x).localeCompare(String(y),"es"))*d});
+const el=document.getElementById(id);
+el.innerHTML="<caption class='sr'>Ordenable por columna</caption><thead><tr>"+cols.map(c=>`<th scope="col" class="${c.n?"n":""}" aria-sort="${c.k==k?(d>0?"ascending":"descending"):"none"}"><button type="button" data-k="${c.k}">${c.h}${c.k==k?(d>0?" ▲":" ▼"):""}</button></th>`).join("")+"</tr></thead><tbody>"+srt.map(r=>`<tr class="${selKey&&S[selKey]==r.cod?"sel":""}">`+cols.map((c,i)=>`<td class="${c.n?"n":""}">${i==0&&onsel?`<button type="button" data-sel="${esc(r.cod)}" aria-pressed="${S[selKey]==r.cod}">${c.f?c.f(r):esc(r[c.k])}</button>`:(c.f?c.f(r):esc(r[c.k]))}</td>`).join("")+"</tr>").join("")+"</tbody>";
+el.querySelectorAll("th button").forEach(b=>b.onclick=()=>{S[sk]=[b.dataset.k,S[sk][0]==b.dataset.k?-S[sk][1]:-1];render()});
+if(onsel)el.querySelectorAll("[data-sel]").forEach(b=>b.onclick=()=>{S[selKey]=S[selKey]==b.dataset.sel?null:b.dataset.sel;render()});}
+function bars(id,items,val,lab,selKey,title){const W=720,rh=24,h=items.length*rh+30,mx=Math.max(...items.map(val),1),L=200;
+const sel=selKey?S[selKey]:null;
+document.getElementById(id).innerHTML=`<svg viewBox="0 0 ${W} ${h}" role="img" aria-label="${esc(title)}"><title>${esc(title)}</title>`+items.map((it,i)=>{const w=(val(it)/mx)*(W-L-170),y=i*rh+14,on=sel&&sel==it.cod;return`<g class="bar" tabindex="0" role="button" aria-pressed="${!!on}" aria-label="${esc(lab(it))}: ${esc(it._t)}" data-c="${esc(it.cod)}"><text x="${L-6}" y="${y+14}" text-anchor="end">${esc(lab(it).slice(0,30))}</text><rect x="${L}" y="${y}" width="${Math.max(w,2)}" height="18" fill="${on?"var(--ac2)":"var(--ac)"}" ${on?'stroke="var(--fg)" stroke-width="3"':""}/><text x="${L+w+5}" y="${y+14}">${esc(it._t)}</text></g>`}).join("")+"</svg>";
+if(selKey)document.querySelectorAll(`#${id} .bar`).forEach(g=>{const f=()=>{S[selKey]=S[selKey]==g.dataset.c?null:g.dataset.c;render()};g.onclick=f;g.onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();f()}}})}
+const T1=[{k:"cod",h:"Código"},{k:"nombre",h:"Capítulo"},{k:"pagos",h:"Pagos ($)",n:1,f:r=>$(r.pagos)},{k:"tx",h:"Transacciones",n:1,f:r=>$(r.tx)},{k:"part",h:"% pagos ministerio",n:1,f:r=>P(r.part)},{k:"acum",h:"% acumulado",n:1,f:r=>r.acum!=null?P(r.acum):"–"}];
+/* ===== Render ===== */
+function render(){
+document.getElementById("integ").textContent=META.integrantes;
+document.getElementById("kpis").innerHTML=[["Pagos totales ($)",$(TOT.pagos)],["Transacciones",$(TOT.tx)],["Capítulos",CAPS.length],["Áreas (filas)",D.length],["Capítulo mayor pago",`${CAPS[0].cod} · ${P(CAPS[0].part)}`]].map(a=>`<div class="kpi" role="listitem"><b>${a[1]}</b><span>${a[0]}</span></div>`).join("");
+const tr=CAPS.map(c=>({c,t:rate(c.cod)}));
+document.getElementById("sint").innerHTML=`<p><strong>Ministerio:</strong> de las Culturas, las Artes y el Patrimonio · <strong>Partida:</strong> 29 · <strong>Período:</strong> año 2026; ${esc(META.corte)} · <strong>Descarga:</strong> ${esc(META.fechaDescarga)}.</p><p><strong>Alcance según la ley:</strong> Ley 21.796, Partida 29, GASTOS totales ${$(LEY_TOT.g)} miles de $ (PDF p. ${LEY_TOT.pdf}, impresa ${LEY_TOT.imp}) en ${Object.keys(LEY).length} capítulos.</p><p><strong>Conclusión principal:</strong> los pagos del CSV suman $${$(TOT.pagos)} (${P(TOT.pagos/(LEY_TOT.g*1000))} de la ley inicial de la partida). El capítulo ${CAPS[0].cod} concentra ${P(CAPS[0].part)} de los pagos y ${n80} capítulos bastan para superar el 80,00%; la Institución A es el capítulo ${A.cod}.</p>`;
+/* Nivel 1 */
+document.getElementById("u1").textContent=`Universo: ${CAPS.length} capítulos de la partida 29. Denominador de participaciones: pagos totales del ministerio $${$(TOT.pagos)}.`;
+const f1=CAPS.filter(c=>norm(c.cod+" "+c.nombre).includes(norm(S.q1)));
+document.getElementById("e1").textContent=f1.length?"":"Sin resultados para el filtro. Use «Restablecer».";
+table("t1",T1,f1,"s1",true,"sel1");
+bars("c1",f1.map(c=>({...c,_t:$(c.pagos/1e6)+" M$ · "+P(c.part)})),c=>c.pagos,c=>c.cod+" "+c.nombre,"sel1","Pagos por capítulo en millones de pesos (clic o Enter para destacar)");
+const top=CAPS.slice(0,5),s1=S.sel1&&CAPS.find(c=>c.cod==S.sel1);
+document.getElementById("k1").innerHTML=`<p><strong>Ranking (hasta 5 capítulos):</strong> ${top.map(c=>c.cod+" "+P(c.part)).join("; ")}. <strong>Mínimo para llegar a 80,00%:</strong> ${n80} capítulo(s), acumulado ${P(CAPS[n80-1].acum)}.</p>${s1?`<p><strong>Seleccionado:</strong> ${esc(s1.nombre)}: $${$(s1.pagos)} (${P(s1.part)} de los pagos ministeriales), ${$(s1.tx)} transacciones.</p>`:""}<p class="src">Concentración no es desempeño: indica dónde se pagó más, no si se pagó bien ni cuánto se logró.</p>`;
+/* Nivel 2 */
+document.getElementById("u2").textContent=`Institución A = capítulo ${A.cod} (${A.nombre}), el de mayores pagos entre los capítulos con al menos 5 áreas (${elegibles.map(e=>e.cod+": "+e.n+" áreas").join("; ")}). Universo: ${AREAS.length} áreas; denominador: pagos del capítulo $${$(A.pagos)}.${tieA?" ¡EMPATE: informar al docente!":""}`;
+const T2=[{k:"cod",h:"Área"},{k:"nombre",h:"Nombre"},{k:"pagos",h:"Pagos ($)",n:1,f:r=>$(r.pagos)},{k:"tx",h:"Transacciones",n:1,f:r=>$(r.tx)},{k:"part",h:"% pagos de A",n:1,f:r=>P(r.part)},{k:"pm",h:"Pago prom./transacción ($)",n:1,f:r=>$(r.pm)}];
+AREAS.forEach(a=>a.pm=a.pagos/a.tx);
+const f2=AREAS.filter(a=>norm(a.cod+" "+a.nombre).includes(norm(S.q2)));
+document.getElementById("e2").textContent=f2.length?"":"Sin resultados para el filtro. Use «Restablecer».";
+table("t2",T2,f2,"s2",true,"sel2");
+bars("c2",f2.map(a=>({...a,_t:$(a.pagos/1e6)+" M$ · "+P(a.part)})),a=>a.pagos,a=>a.cod+" "+a.nombre,"sel2","Pagos por área de la Institución A en millones de pesos");
+const dom=AREAS[0],sec=AREAS[1],pmA=A.pagos/A.tx,s2=S.sel2&&AREAS.find(a=>a.cod==S.sel2);
+document.getElementById("k2").innerHTML=`<p><strong>Área dominante:</strong> ${esc(dom.nombre)} (${dom.cod}) con ${P(dom.part)} de los pagos de A, frente a ${esc(sec.nombre)} con ${P(sec.part)} (${(dom.pagos/sec.pagos).toFixed(2).replace(".",",")} veces).</p><p><strong>Pago promedio por transacción (universo: ${AREAS.length} áreas de A):</strong> $${$(A.pagos)} ÷ ${$(A.tx)} = <strong>$${$(pmA)}</strong>. Es una media de montos muy distintos (compras menores, remuneraciones, transferencias a fondos); no equivale a lo recibido por beneficiario y es sensible a pagos grandes.</p><p class="src">Límite: el área «${esc(dom.nombre)}» es una unidad administrativa que paga; el destino final de los recursos (artistas, organizaciones, regiones) no se observa en el CSV. ${s2?`<br><strong>Seleccionada:</strong> ${esc(s2.nombre)}: $${$(s2.pagos)}, ${P(s2.part)} de A, promedio $${$(s2.pm)}.`:""}</p>`;
+/* Ley */
+const rows3=CAPS.map(c=>({cod:c.cod,nombre:LEY[c.cod].n,pagos:c.pagos,ley:LEY[c.cod].g,leyp:LEY[c.cod].g*1000,tasa:c.pagos/(LEY[c.cod].g*1000),dif:c.pagos/(LEY[c.cod].g*1000)-REF,dpesos:c.pagos-REF*LEY[c.cod].g*1000,pag:`PDF ${LEY[c.cod].pdf} (imp. ${LEY[c.cod].imp})`}));
+const T3=[{k:"cod",h:"Cap."},{k:"nombre",h:"Capítulo"},{k:"ley",h:"Ley GASTOS (miles $)",n:1,f:r=>$(r.ley)},{k:"leyp",h:"Ley ($)",n:1,f:r=>$(r.leyp)},{k:"pagos",h:"Pagos ($)",n:1,f:r=>$(r.pagos)},{k:"tasa",h:"Tasa de pagos",n:1,f:r=>P(r.tasa)},{k:"dif",h:"Dif. vs 75,00%",n:1,f:r=>PP(r.dif)},{k:"dpesos",h:"Dif. vs 75% ($)",n:1,f:r=>$(r.dpesos)},{k:"pag",h:"Páginas"}];
+table("t3",T3,rows3,"s3",false);
+const lt=TOT.pagos/(LEY_TOT.g*1000);
+bars("c3",rows3.map(r=>({...r,_t:P(r.tasa)})),r=>r.tasa,r=>r.cod+" "+r.nombre,null,"Tasa de pagos por capítulo (referente 75,00%)");
+document.getElementById("k3").innerHTML=`<p>Los ${rows3.length} capítulos de la partida están incluidos. Total partida: pagos $${$(TOT.pagos)} frente a ley $${$(LEY_TOT.g*1000)} → tasa ${P(lt)}, ${PP(lt-REF)} respecto del referente 75,00% (PDF p. ${LEY_TOT.pdf}). La suma de los GASTOS por capítulo (${$(Object.values(LEY).reduce((s,x)=>s+x.g,0))}) coincide con el total de la partida: ${Object.values(LEY).reduce((s,x)=>s+x.g,0)==LEY_TOT.g?"<span class='ok'>sí</span>":"NO"}.</p>`;
+/* Escenario */
+const sc=document.getElementById("sc");if(!sc.options.length){sc.innerHTML=Object.keys(LEY).map(k=>`<option value="${k}">${k} · ${LEY[k].n}</option>`).join("");setVals()}
+scen();macro();
+/* Hallazgos */
+const c1=CAPS.find(c=>c.cod=="01"),c3=CAPS.find(c=>c.cod=="03"),c2=CAPS.find(c=>c.cod=="02");
+const r1=rate("01"),r2=rate("02"),r3=rate("03");
+const tr_=k=>((GASTO_SUB[k][24]||0)+(GASTO_SUB[k][33]||0))/LEY[k].g;
+document.getElementById("h").innerHTML=`
+<div class="card"><h3>1. Concentración en dos capítulos (tabla y gráfico del Nivel 1)</h3><p><strong>Evidencia:</strong> los capítulos 01 y 03 reúnen ${P(c1.part+c3.part)} de los pagos; el 02 solo ${P(c2.part)}. Bastan ${n80} capítulos para superar el 80,00%. <strong>Interpretación:</strong> el flujo de pagos lo dominan la Subsecretaría de las Culturas y las Artes y el Servicio Nacional del Patrimonio Cultural. <strong>Límite:</strong> concentración no es desempeño ni mérito.</p></div>
+<div class="card"><h3>2. Un área administrativa domina la Institución A (tabla y gráfico del Nivel 2)</h3><p><strong>Evidencia:</strong> «${esc(dom.nombre)}» concentra ${P(dom.part)} de los pagos de A, y la SEREMI Metropolitana es la segunda con ${P(AREAS.find(a=>a.cod=="013").part)}. <strong>Interpretación:</strong> los pagos se canalizan centralmente y por la unidad que los ejecuta, no necesariamente donde ocurre la actividad cultural. <strong>Límite:</strong> el CSV no muestra beneficiarios finales ni el territorio donde se usa el gasto.</p></div>
+<div class="card"><h3>3. Ritmo de pagos al corte del 30/09/2026 (tabla «Pagos y ley»)</h3><p><strong>Evidencia:</strong> al 30/09/2026 había transcurrido el 75,00% del año (9 de 12 meses), pero las tasas de pagos son ${P(r1)} (cap. 01), ${P(r2)} (cap. 02) y ${P(r3)} (cap. 03); la partida completa va en ${P(lt)}, es decir ${PP(lt-REF)} bajo el referente, o $${$(REF*LEY_TOT.g*1000-TOT.pagos)} por pagar para alcanzarlo. Ningún capítulo llega a 75,00%; el más cercano es el 02 (${PP(r2-REF)}) y el más lejano el 03 (${PP(r3-REF)}). <strong>Interpretación (hipótesis):</strong> la composición legal del gasto explica parte de la brecha: el cap. 02 destina ${P((GASTO_SUB["02"][21]+GASTO_SUB["02"][22])/LEY["02"].g)} de su gasto a personal y bienes y servicios, que se pagan de forma más pareja; el cap. 01 destina ${P(tr_("01"))} a transferencias y el cap. 03 ${P(tr_("03")+GASTO_SUB["03"][31]/LEY["03"].g)} a transferencias e inversión, que suelen pagarse por convocatorias e hitos de obra y podrían concentrarse hacia fines de año. <strong>Límite:</strong> el CSV no trae la fecha de cada pago, así que ese calendario no puede comprobarse; los pagos no son gasto devengado y la ley es el presupuesto inicial (sin modificaciones durante el año). Una tasa baja no prueba por sí sola atraso ni ineficiencia.</p></div>
+<div class="card"><h3>4. Qué es compra y qué es transferencia (sección «Escenario y macro»)</h3><p><strong>Evidencia:</strong> según la ley, las compras (subtítulos 22, 29 y 31) son ${P(alphaOf("01"))} del gasto del cap. 01, ${P(alphaOf("02"))} del 02 y ${P(alphaOf("03"))} del 03. Con los valores de referencia (c = ${VALS.c.v.toString().replace(".",",")}; t = ${VALS.t.v.toString().replace(".",",")}; m = ${VALS.m.v.toString().replace(".",",")}), el multiplicador es k = ${(1/(1-VALS.c.v*(1-VALS.t.v)+VALS.m.v)).toFixed(3).replace(".",",")}. Si los tres capítulos llegaran al 75,00% de pagos, la parte que sería compra pública sumaría $${$(["01","02","03"].reduce((s,k)=>s+alphaOf(k)*(REF*LEY[k].g*1000-CAPS.find(x=>x.cod==k).pagos),0))} y el efecto ilustrativo sobre el producto sería ΔY ≈ $${$((1/(1-VALS.c.v*(1-VALS.t.v)+VALS.m.v))*["01","02","03"].reduce((s,k)=>s+alphaOf(k)*(REF*LEY[k].g*1000-CAPS.find(x=>x.cod==k).pagos),0))}. <strong>Interpretación:</strong> como lo pendiente de pagar es sobre todo transferencia (sobre todo en el cap. 01), el impacto en demanda pasa por la propensión a gastar de los receptores y es menor que el de una compra directa. <strong>Límite:</strong> c, t y m son promedios nacionales de años distintos usados como aproximación, y adelantar pagos de un presupuesto ya aprobado no es gasto adicional.</p></div>
+<div class="card"><h3>Conclusión</h3><p>Al 30/09/2026 el ministerio había pagado el ${P(lt)} de su presupuesto inicial, bajo el 75,00% que correspondía al avance del año; los pagos se concentran en los capítulos 01 y 03 y, dentro de la Institución A, en la Subsecretaría. Como la mayor parte del gasto legal son transferencias, la lectura macroeconómica adecuada es de composición y ritmo del gasto: el efecto sobre el producto es acotado e ilustrativo, y para afirmar atraso o ineficiencia faltarían las fechas de pago, el gasto devengado y el presupuesto vigente.</p></div>`;
+/* Datos y método */
+document.getElementById("fuentes").innerHTML=`<ul><li>Pagos: Presupuesto Abierto (presupuestoabierto.gob.cl), Instituciones → Culturas, botón CSV, descarga manual, sin API. Filtro: partida 29. Fecha: ${esc(META.fechaDescarga)}. ${esc(META.corte)}</li><li>Ley: Ley 21.796 de Presupuestos 2026 (dipres.gob.cl). Páginas: PDF 1170 (total partida), 1172 (GASTOS e INGRESOS por capítulo), 1177 (FONDART, Música, Audiovisual), 1191 (inversión cap. 03), 1200 (Fondo del Patrimonio).</li><li>Unidades: pagos en pesos; ley en miles de pesos (×1.000). Estructura: 8 columnas (partida, capitulo, area, nombre_partida, nombre_capitulo, nombre_area, count, sum); una fila por partida-capítulo-área. count = transacciones, sum = pagos en pesos.</li></ul>`;
+const g1=sumBy(D,"capitulo"),sa=AR_ROWS.reduce((s,r)=>s+r.sum,0),srr=rawRows.reduce((s,r)=>s+r.sum,0);
+const keys=new Set(),dups=D.filter(r=>{const k=r.partida+r.capitulo+r.area;if(keys.has(k))return true;keys.add(k);return false}).length,vac=D.reduce((s,r)=>s+Object.values(r).filter(v=>v===""||v==null||Number.isNaN(v)).length,0);
+const shS=CAPS.reduce((s,c)=>s+c.part,0),shR=CAPS.map(c=>(c.part*100).toFixed(2)).reduce((s,x)=>s+ +x,0);
+const nomOrig=new Set(rawRows.map(r=>r.nombre_partida)).size;
+const ok=b=>b?"<span class='ok'>✔ cuadra</span>":"<strong>✘ no cuadra</strong>";
+document.getElementById("val").innerHTML=`<ul>
+<li><strong>V1</strong> suma de áreas vs total de A: ${$(sa)} vs ${$(A.pagos)} ${ok(sa==A.pagos)}; transacciones ${$(AR_ROWS.reduce((s,r)=>s+r.count,0))} vs ${$(A.tx)}.</li>
+<li><strong>V2</strong> capítulos vs original filtrado (partida 29): ${$(g1.reduce((s,c)=>s+c.pagos,0))} vs ${$(srr)} ${ok(g1.reduce((s,c)=>s+c.pagos,0)==srr)}. Cambios por limpieza: filas originales ${rawRows.length} → finales ${D.length}; 0 filas eliminadas; se unificó el nombre de partida (${nomOrig} variantes de nombre_partida en el original → 1). Los nombres de área no se alteraron (p. ej. el área 034 viene truncada en la fuente).</li>
+<li><strong>V3</strong> duplicados por partida-capítulo-área: ${dups}; celdas vacías o no numéricas: ${vac}. ${ok(dups==0&&vac==0)}</li>
+<li><strong>V4</strong> unidades: ley en miles de $ × 1.000 → pesos. Ej.: cap. 01 = ${$(LEY["01"].g)} miles = $${$(LEY["01"].g*1000)}.</li>
+<li><strong>V5</strong> participaciones: suma exacta de participaciones = ${P(shS)}; sumando los valores ya redondeados a 2 decimales da ${shR.toFixed(2).replace(".",",")}% (diferencia de 0,01 pp solo por redondeo) ${ok(Math.abs(shR-100)<=0.02)}.</li></ul>`;
+document.getElementById("ialog").innerHTML=`<p><strong>Herramienta:</strong> Claude (Anthropic), usado como apoyo de programación y diseño. <strong>Encargos:</strong> (1) construir un único index.html offline con Nivel 1 y 2, ley, escenario, validaciones; (2) extraer de la Ley 21.796 los GASTOS por capítulo con página del PDF; (3) redactar borradores de hallazgos y análisis macro. (4) completar integrantes, fechas de descarga y de corte, redactar hallazgos y conclusiones con los resultados calculados, y buscar y citar los valores de c, t y m. <strong>Límites de la IA:</strong> no pudo abrir el PDF de la ley en esta revisión, por lo que las páginas citadas y los montos de la ley se mantienen según el registro del grupo; c, t y m provienen de búsquedas en la web y deben confirmarse en la fuente citada.</p>
+<table><thead><tr><th>Comprobación</th><th>Fuente</th><th>Operación</th><th>Resultado</th><th>Contraste</th></tr></thead><tbody>
+<tr><td>Suma</td><td>CSV final, áreas del cap. 01</td><td>Σ sum (17 filas)</td><td>$${$(sa)}</td><td>Igual al total del capítulo calculado por agrupación (V1) y recalculado con pandas fuera del HTML.</td></tr>
+<tr><td>Conversión ley→pesos</td><td>Ley, PDF p. 1172, cap. 01</td><td>311.731.164 × 1.000</td><td>$311.731.164.000</td><td>Verificar manualmente contra el PDF; la suma de los tres capítulos (527.326.200) coincide con el total de la partida, PDF p. 1170.</td></tr>
+<tr><td>Tasa</td><td>Pagos cap. 01 y ley en pesos</td><td>${$(c1.pagos)} ÷ 311.731.164.000</td><td>${P(r1)}</td><td>Recalculable con calculadora; coincide con la tabla «Pagos y ley».</td></tr></tbody></table>
+<p><strong>Revisión del 01/12/2026:</strong> la IA recalculó con Python los pagos por capítulo y las tasas a partir de pagos_final.csv (total $271.817.092.544; 41 filas) y comprobó que el CSV incrustado en este index es idéntico a pagos_final.csv. <strong>Contraste de cálculo e interpretación:</strong> la IA propuso al inicio numerar páginas según el índice impreso; al abrir el PDF se comprobó un desfase de 12 páginas (la portada de la partida 29 está en PDF 1169, impresa 1157). <strong>Decisión:</strong> se corrigió y se citan ambas numeraciones. Se rechazó usar cifras de otros documentos de Dipres (Proyecto 2026/2027), por no ser la Ley 21.796.</p>`;
+document.getElementById("code").textContent=document.getElementById("app").textContent;
+document.getElementById("po").textContent=ORIG;document.getElementById("pc").textContent=CLEAN;
+}
+function scen(){const k=document.getElementById("sc").value,m=Math.max(0,+document.getElementById("sm").value||0)/100,c=CAPS.find(x=>x.cod==k),ley=LEY[k].g*1000,obj=m*ley,dif=obj-c.pagos;
+document.getElementById("so").innerHTML=`<p>Universo: capítulo ${k} (${LEY[k].n}). Ley (GASTOS, PDF p. ${LEY[k].pdf}): ${$(LEY[k].g)} miles = $${$(ley)}. Pagos CSV: $${$(c.pagos)} (tasa ${P(c.pagos/ley)}).</p><p><strong>Meta ${P(m)} → monto objetivo $${$(obj)}.</strong> Diferencia frente a los pagos: <strong>${dif>=0?"+":"−"}$${$(Math.abs(dif))}</strong> (${PP(m-c.pagos/ley)}). ${dif>=0?"Faltaría pagar ese monto para alcanzar la meta.":"Los pagos ya superan la meta en ese monto."}</p>`}
+function macro(){const k=document.getElementById("sc").value,m=(+document.getElementById("sm").value||0)/100,c=CAPS.find(x=>x.cod==k),dif=m*LEY[k].g*1000-c.pagos;
+const v=id=>{const x=document.getElementById(id).value;return x===""?null:+x},a=v("ma"),cc=v("mc"),t=v("mt"),mm=v("mm");
+let h=`<p>Multiplicador simbólico (economía abierta con impuestos proporcionales): <strong>k = 1 / [1 − c(1 − t) + m]</strong> y ΔY = k · ΔG<sub>efectivo</sub>, con ΔG<sub>efectivo</sub> = α · Δpagos.</p>`;
+if(a!==null&&cc!==null&&t!==null&&mm!==null){const kk=1/(1-cc*(1-t)+mm),dG=a/100*dif;h+=`<p>Con los valores ingresados: k = ${kk.toFixed(3).replace(".",",")}; ΔG = $${$(dG)}; ΔY ≈ $${$(kk*dG)}. Son valores de referencia precargados (fuentes citadas abajo) o editados por usted: aproximaciones, no datos del CSV ni de la ley.</p>`}else h+=`<p>Δpagos = ${dif>=0?"+":"−"}$${$(Math.abs(dif))}. Sin parámetros ingresados, el resultado se deja simbólico: ΔY = k · α · (${dif>=0?"+":"−"}$${$(Math.abs(dif))}). Los parámetros no figuran en el CSV ni en la ley y no se inventan.</p>`;
+document.getElementById("mo").innerHTML=h}
+function macroTxt(){const c1=GASTO_SUB["01"],c3=GASTO_SUB["03"];document.getElementById("mtxt").innerHTML=`
+<h3>1. Demanda agregada</h3><p>Y = C + I + G + X − M. En la ley, el capítulo 01 destina ${$(c1[24])} miles a transferencias corrientes (FONDART ${$(18292856)}, Fondo Audiovisual ${$(30000469)}; PDF p. 1177) y el capítulo 03 ${$(c3[31])} miles a iniciativas de inversión (PDF p. 1191) más el Fondo del Patrimonio ${$(4750644)} miles (PDF p. 1200). <em>Compras</em> (subt. 22, 29, 31): entran directo a G (consumo) o a inversión pública y su canal es la demanda por bienes, servicios y construcción. <em>Transferencias</em> (subt. 24 y 33): no son compra; elevan el ingreso de los receptores y solo se convierten en demanda según su propensión a gastar (canal C, o I privada si financian proyectos). <em>Operaciones financieras</em> (subt. 30, 32): la partida no registra montos en ellas. Límite: los pagos no son devengado y la autorización es presupuesto inicial.</p>
+<h3>2. Multiplicador y escenario</h3><p>Si el mayor pago es una compra, ΔG eleva Y en k·ΔG; si es transferencia, el efecto pasa por c y es menor. La diferencia de pagos del escenario no equivale automáticamente a un cambio de G ni del PIB: puede ser calendario (adelantar pagos de un presupuesto ya aprobado) y no gasto adicional. Supuestos: precios fijos, capacidad ociosa, tasa de interés constante, sin efecto expulsión (crowding out).</p>
+<h3>3. Financiamiento</h3><p>Ingresos de la partida: ${$(527326200)} miles; Aporte Fiscal ${$(523395798)} miles (${P(523395798/527326200)}), Transferencias Corrientes ${$(2382191)} (${P(2382191/527326200)}), Ingresos de Operación ${$(458920)} (PDF p. 1170 y 1172). Son montos presupuestados, no recaudación efectiva. Un escenario con más pagos se financia con Aporte Fiscal, es decir, con impuestos o deuda: si es deuda, el efecto neto depende del crowding out; con presupuesto equilibrado actúa el teorema de Haavelmo (multiplicador cercano a 1 si Δ impuestos = ΔG).</p>
+<h3>4. Tesis</h3><p><strong>Hecho:</strong> el ministerio se financia casi totalmente con Aporte Fiscal y su gasto legal es sobre todo transferencias. <strong>Hipótesis:</strong> el impacto agregado de este gasto sobre la demanda es acotado y depende de la propensión a gastar de los receptores culturales y del calendario de pagos. <strong>Límites:</strong> c, t y m son promedios nacionales usados como aproximación y los pagos no son gasto devengado; el resultado del multiplicador es ilustrativo y no una estimación del efecto sobre el PIB.</p>`}
+function setAlpha(){document.getElementById("ma").value=(alphaOf(document.getElementById("sc").value)*100).toFixed(2)}
+function setVals(){setAlpha();document.getElementById("mc").value=VALS.c.v;document.getElementById("mt").value=VALS.t.v;document.getElementById("mm").value=VALS.m.v}
+function vsrc(){document.getElementById("vsrc").innerHTML=`<h3>Fuentes de los valores simbólicos</h3><div class="tw"><table class="vs"><thead><tr><th>Parámetro</th><th class="n">Valor</th><th>Fuente y año</th></tr></thead><tbody>
+<tr><td>α · parte de la diferencia que es compra pública</td><td class="n">según capítulo</td><td>Cálculo propio con la Ley 21.796, partida 29: (subtítulos 22 + 29 + 31) ÷ GASTOS del capítulo. Cap. 01 = ${P(alphaOf("01"))}; cap. 02 = ${P(alphaOf("02"))}; cap. 03 = ${P(alphaOf("03"))} (PDF p. 1172). Los subtítulos 21 (personal), 24 y 33 (transferencias) no se cuentan como compra.</td></tr>
+${["c","t","m"].map(k=>`<tr><td>${esc(VALS[k].lab)}</td><td class="n">${VALS[k].v.toString().replace(".",",")}</td><td>${esc(VALS[k].fuente)} <a href="${VALS[k].url}" target="_blank" rel="noopener">enlace</a>. Consultado el 01/12/2026.</td></tr>`).join("")}
+</tbody></table></div><p class="src">Advertencia: c, t y m son razones promedio respecto del PIB (no propensiones marginales) y provienen de años distintos (2018 y 2023); se usan como aproximación para ilustrar el cálculo del multiplicador.</p>`}
+/* ===== Eventos ===== */
+["q1","q2"].forEach(i=>document.getElementById(i).addEventListener("input",e=>{S[i]=e.target.value;render()}));
+const sm=document.getElementById("sm"),sr=document.getElementById("sr");
+sm.oninput=()=>{sr.value=sm.value;scen();macro()};sr.oninput=()=>{sm.value=(+sr.value).toFixed(2);scen();macro()};
+document.getElementById("sc").onchange=()=>{setAlpha();scen();macro()};["ma","mc","mt","mm"].forEach(i=>document.getElementById(i).oninput=macro);
+document.getElementById("reset").onclick=()=>{S=S0();["q1","q2"].forEach(i=>document.getElementById(i).value="");sm.value="75.00";sr.value=75;document.getElementById("sc").selectedIndex=0;setVals();render()};
+const dl=(t,n)=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv;charset=utf-8"}));a.download=n;a.click()};
+document.getElementById("dl").onclick=()=>dl(CLEAN,"pagos_final.csv");document.getElementById("dlo").onclick=()=>dl(ORIG,"pagos_original.csv");
+macroTxt();vsrc();render();
+</script>
+<script>(function(){const links=[...document.querySelectorAll("nav a")],secs=links.map(a=>document.querySelector(a.getAttribute("href")));
+const set=id=>links.forEach(a=>{const on=a.getAttribute("href")=="#"+id;a.classList.toggle("active",on);on?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current")});
+let tk=0;const upd=()=>{tk=0;const y=innerHeight*.3;let cur=secs[0].id;secs.forEach(s=>{if(s.getBoundingClientRect().top<=y)cur=s.id});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur=secs[secs.length-1].id;set(cur)};
+addEventListener("scroll",()=>{if(!tk)tk=requestAnimationFrame(upd)},{passive:true});addEventListener("resize",upd);upd()})();</script>
+</body>
+</html>
